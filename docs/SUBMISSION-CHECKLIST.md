@@ -11,7 +11,7 @@ your own Canvas group number, always with three digits.
 
 The rules are in [GAME.md](GAME.md). 
 
-**This assessment is AI prohibited:** all submissions must be written by
+**This assessment is allowed for AI to be completely used for everything:** all submissions must be written by
 humans (see the coursework brief).
 
 ## 1. Start the container
