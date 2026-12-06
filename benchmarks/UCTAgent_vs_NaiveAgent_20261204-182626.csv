@@ -1,0 +1,11 @@
+seed,agent_as,swapped,winner,win_method,agent_won,agent_move_time_s,agent_turns,total_turns
+0,P1,False,agent,WIN,True,22.258,23,45
+2,P2,True,agent,WIN,True,31.24,32,64
+4,P1,True,agent,WIN,True,23.091,24,47
+6,P2,True,agent,WIN,True,28.304,29,58
+8,P1,True,agent,WIN,True,48.378,49,97
+10,P2,True,agent,WIN,True,24.349,25,50
+12,P1,True,agent,WIN,True,17.153,18,35
+14,P2,True,agent,WIN,True,28.276,29,58
+16,P1,True,agent,WIN,True,23.165,24,47
+18,P2,False,agent,WIN,True,27.315,27,54
